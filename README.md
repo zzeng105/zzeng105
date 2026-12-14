@@ -2,7 +2,7 @@
 
 <h1 align="center">Hi 👋, I'm Zach Zeng</h1>
 <p align="center">M.S. Computer Science student at the University of Florida</p>
-<p align="center"><a href="https://www.zachzengcodes.com/">Portfolio</a> · <a href="https://www.linkedin.com/in/zzeng-uf">LinkedIn</a></p>
+<p align="center"><a href="https://zacharyzeng.com/">Portfolio</a> · <a href="https://www.linkedin.com/in/zzeng105/">LinkedIn</a></p>
 
 ## About Me
 
